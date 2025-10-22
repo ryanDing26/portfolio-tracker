@@ -4,7 +4,7 @@ WORKDIR /app
 
 # Copy go mod files if they exist
 COPY go.mod go.sum ./
-RUN go mod download 2>/dev/null || true
+RUN go mod download
 
 # Copy source code
 COPY . .
